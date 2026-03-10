@@ -1,0 +1,501 @@
+order_id,customer_name,city,product_name,category,order_date,quantity,price,total_amount
+1,Arjun Nair,Delhi,Laptop,Electronics,2024-02-05,3,60000,180000
+2,Neha Gupta,Mumbai,Headphones,Electronics,2024-01-14,3,3000,9000
+3,Arjun Nair,Chennai,Tablet,Electronics,2024-03-16,1,18000,18000
+4,Karan Kapoor,Delhi,Laptop,Electronics,2024-01-28,1,60000,60000
+5,Neha Gupta,Hyderabad,Bluetooth Speaker,Electronics,2024-03-12,1,3500,3500
+6,Neha Gupta,Chennai,Tablet,Electronics,2024-01-29,2,18000,36000
+7,Sneha Iyer,Hyderabad,Backpack,Accessories,2024-04-07,1,2000,2000
+8,Aditya Singh,Mumbai,T-Shirt,Fashion,2024-02-05,2,1200,2400
+9,Amit Verma,Mumbai,Shoes,Fashion,2024-01-12,1,2500,2500
+10,Karan Kapoor,Delhi,Shoes,Fashion,2024-03-18,2,2500,5000
+11,Rohan Mehta,Kolkata,Laptop,Electronics,2024-02-28,3,60000,180000
+12,Vikas Yadav,Delhi,T-Shirt,Fashion,2024-03-11,1,1200,1200
+13,Rohan Mehta,Kolkata,Bluetooth Speaker,Electronics,2024-03-14,2,3500,7000
+14,Neha Gupta,Chennai,Mobile Phone,Electronics,2024-03-25,1,20000,20000
+15,Neha Gupta,Kolkata,Backpack,Accessories,2024-04-19,1,2000,2000
+16,Neha Gupta,Kolkata,Mobile Phone,Electronics,2024-02-05,2,20000,40000
+17,Sneha Iyer,Chennai,Shoes,Fashion,2024-02-17,1,2500,2500
+18,Anjali Patel,Mumbai,Backpack,Accessories,2024-04-29,3,2000,6000
+19,Arjun Nair,Chennai,Mobile Phone,Electronics,2024-03-22,3,20000,60000
+20,Amit Verma,Hyderabad,Smart Watch,Accessories,2024-02-29,1,7000,7000
+21,Karan Kapoor,Bangalore,Tablet,Electronics,2024-03-28,1,18000,18000
+22,Anjali Patel,Kolkata,Laptop,Electronics,2024-04-15,1,60000,60000
+23,Rahul Sharma,Kolkata,Shoes,Fashion,2024-02-04,2,2500,5000
+24,Priya Singh,Mumbai,Bluetooth Speaker,Electronics,2024-02-10,3,3500,10500
+25,Neha Gupta,Chennai,Jeans,Fashion,2024-04-23,2,2200,4400
+26,Sanjay Das,Chennai,Jeans,Fashion,2024-02-03,1,2200,2200
+27,Amit Verma,Mumbai,Tablet,Electronics,2024-02-03,3,18000,54000
+28,Meera Joshi,Hyderabad,T-Shirt,Fashion,2024-02-21,3,1200,3600
+29,Anjali Patel,Mumbai,Headphones,Electronics,2024-03-04,3,3000,9000
+30,Priya Singh,Kolkata,Laptop,Electronics,2024-01-20,1,60000,60000
+31,Arjun Nair,Mumbai,T-Shirt,Fashion,2024-01-09,3,1200,3600
+32,Karan Kapoor,Pune,Bluetooth Speaker,Electronics,2024-03-08,2,3500,7000
+33,Rohan Mehta,Hyderabad,Laptop,Electronics,2024-04-02,3,60000,180000
+34,Priya Singh,Chennai,Tablet,Electronics,2024-04-08,2,18000,36000
+35,Arjun Nair,Bangalore,Mobile Phone,Electronics,2024-02-25,2,20000,40000
+36,Amit Verma,Pune,Laptop,Electronics,2024-04-22,3,60000,180000
+37,Meera Joshi,Bangalore,Tablet,Electronics,2024-03-05,1,18000,18000
+38,Sanjay Das,Delhi,Backpack,Accessories,2024-03-05,3,2000,6000
+39,Pooja Sharma,Mumbai,Headphones,Electronics,2024-04-07,2,3000,6000
+40,Amit Verma,Hyderabad,Tablet,Electronics,2024-03-17,1,18000,18000
+41,Anjali Patel,Pune,Laptop,Electronics,2024-04-28,1,60000,60000
+42,Anjali Patel,Kolkata,Backpack,Accessories,2024-01-08,1,2000,2000
+43,Neha Gupta,Hyderabad,Mobile Phone,Electronics,2024-04-03,1,20000,20000
+44,Sneha Iyer,Kolkata,Mobile Phone,Electronics,2024-04-08,3,20000,60000
+45,Amit Verma,Mumbai,Jeans,Fashion,2024-01-22,3,2200,6600
+46,Rohan Mehta,Hyderabad,Bluetooth Speaker,Electronics,2024-01-28,2,3500,7000
+47,Sanjay Das,Hyderabad,Smart Watch,Accessories,2024-02-09,3,7000,21000
+48,Karan Kapoor,Chennai,Shoes,Fashion,2024-04-25,2,2500,5000
+49,Vikas Yadav,Pune,Mobile Phone,Electronics,2024-01-29,1,20000,20000
+50,Priya Singh,Bangalore,Laptop,Electronics,2024-03-11,3,60000,180000
+51,Neha Gupta,Hyderabad,Smart Watch,Accessories,2024-01-10,1,7000,7000
+52,Meera Joshi,Chennai,Laptop,Electronics,2024-01-09,1,60000,60000
+53,Sanjay Das,Delhi,Shoes,Fashion,2024-03-06,1,2500,2500
+54,Neha Gupta,Bangalore,Jeans,Fashion,2024-03-10,1,2200,2200
+55,Amit Verma,Chennai,Bluetooth Speaker,Electronics,2024-03-01,3,3500,10500
+56,Neha Gupta,Kolkata,Jeans,Fashion,2024-01-25,2,2200,4400
+57,Priya Singh,Delhi,T-Shirt,Fashion,2024-02-24,2,1200,2400
+58,Karan Kapoor,Pune,Laptop,Electronics,2024-03-24,3,60000,180000
+59,Arjun Nair,Delhi,Laptop,Electronics,2024-04-03,2,60000,120000
+60,Anjali Patel,Kolkata,Mobile Phone,Electronics,2024-01-25,1,20000,20000
+61,Neha Gupta,Hyderabad,Jeans,Fashion,2024-02-24,1,2200,2200
+62,Amit Verma,Bangalore,Jeans,Fashion,2024-04-21,1,2200,2200
+63,Sanjay Das,Delhi,Jeans,Fashion,2024-01-13,3,2200,6600
+64,Rahul Sharma,Chennai,Tablet,Electronics,2024-01-12,1,18000,18000
+65,Sanjay Das,Kolkata,Smart Watch,Accessories,2024-02-22,1,7000,7000
+66,Sneha Iyer,Pune,Smart Watch,Accessories,2024-04-25,2,7000,14000
+67,Rahul Sharma,Mumbai,T-Shirt,Fashion,2024-02-19,1,1200,1200
+68,Rohan Mehta,Kolkata,Jeans,Fashion,2024-02-24,2,2200,4400
+69,Meera Joshi,Chennai,Tablet,Electronics,2024-04-01,3,18000,54000
+70,Sneha Iyer,Mumbai,Smart Watch,Accessories,2024-01-28,2,7000,14000
+71,Rahul Sharma,Hyderabad,Tablet,Electronics,2024-04-05,1,18000,18000
+72,Anjali Patel,Delhi,Laptop,Electronics,2024-03-02,3,60000,180000
+73,Vikas Yadav,Kolkata,Tablet,Electronics,2024-01-08,1,18000,18000
+74,Vikas Yadav,Delhi,Headphones,Electronics,2024-03-17,1,3000,3000
+75,Priya Singh,Chennai,Smart Watch,Accessories,2024-01-16,2,7000,14000
+76,Sanjay Das,Hyderabad,Smart Watch,Accessories,2024-03-17,3,7000,21000
+77,Rahul Sharma,Hyderabad,Mobile Phone,Electronics,2024-03-25,2,20000,40000
+78,Pooja Sharma,Hyderabad,Tablet,Electronics,2024-04-29,2,18000,36000
+79,Rohan Mehta,Mumbai,Shoes,Fashion,2024-02-03,1,2500,2500
+80,Karan Kapoor,Mumbai,Backpack,Accessories,2024-02-10,2,2000,4000
+81,Sanjay Das,Kolkata,Mobile Phone,Electronics,2024-02-28,1,20000,20000
+82,Pooja Sharma,Hyderabad,Mobile Phone,Electronics,2024-03-09,1,20000,20000
+83,Neha Gupta,Hyderabad,Backpack,Accessories,2024-04-29,1,2000,2000
+84,Anjali Patel,Delhi,Smart Watch,Accessories,2024-02-06,2,7000,14000
+85,Amit Verma,Pune,Tablet,Electronics,2024-02-08,3,18000,54000
+86,Pooja Sharma,Kolkata,Tablet,Electronics,2024-03-26,1,18000,18000
+87,Kavita Rao,Hyderabad,Backpack,Accessories,2024-01-14,3,2000,6000
+88,Sanjay Das,Mumbai,Backpack,Accessories,2024-04-23,1,2000,2000
+89,Priya Singh,Chennai,Tablet,Electronics,2024-02-04,1,18000,18000
+90,Rohan Mehta,Hyderabad,Smart Watch,Accessories,2024-02-13,3,7000,21000
+91,Neha Gupta,Chennai,Backpack,Accessories,2024-03-03,3,2000,6000
+92,Rohan Mehta,Kolkata,Laptop,Electronics,2024-03-22,1,60000,60000
+93,Karan Kapoor,Kolkata,Backpack,Accessories,2024-01-01,1,2000,2000
+94,Anjali Patel,Kolkata,Headphones,Electronics,2024-02-03,3,3000,9000
+95,Amit Verma,Chennai,Jeans,Fashion,2024-03-31,3,2200,6600
+96,Karan Kapoor,Hyderabad,Laptop,Electronics,2024-01-10,1,60000,60000
+97,Sanjay Das,Chennai,Headphones,Electronics,2024-01-05,3,3000,9000
+98,Kavita Rao,Bangalore,Bluetooth Speaker,Electronics,2024-01-19,3,3500,10500
+99,Karan Kapoor,Mumbai,Laptop,Electronics,2024-02-16,2,60000,120000
+100,Sanjay Das,Kolkata,Laptop,Electronics,2024-01-27,2,60000,120000
+101,Arjun Nair,Mumbai,Mobile Phone,Electronics,2024-04-09,2,20000,40000
+102,Vikas Yadav,Kolkata,T-Shirt,Fashion,2024-04-05,3,1200,3600
+103,Amit Verma,Mumbai,Headphones,Electronics,2024-04-22,1,3000,3000
+104,Karan Kapoor,Delhi,Headphones,Electronics,2024-04-28,3,3000,9000
+105,Anjali Patel,Kolkata,T-Shirt,Fashion,2024-04-20,3,1200,3600
+106,Meera Joshi,Kolkata,Smart Watch,Accessories,2024-01-21,2,7000,14000
+107,Aditya Singh,Chennai,Mobile Phone,Electronics,2024-04-21,2,20000,40000
+108,Rahul Sharma,Kolkata,Jeans,Fashion,2024-01-26,1,2200,2200
+109,Kavita Rao,Pune,Shoes,Fashion,2024-04-15,2,2500,5000
+110,Aditya Singh,Kolkata,Smart Watch,Accessories,2024-01-04,1,7000,7000
+111,Arjun Nair,Mumbai,T-Shirt,Fashion,2024-02-05,2,1200,2400
+112,Kavita Rao,Delhi,Backpack,Accessories,2024-03-23,2,2000,4000
+113,Vikas Yadav,Pune,Tablet,Electronics,2024-04-30,2,18000,36000
+114,Rahul Sharma,Delhi,Backpack,Accessories,2024-03-15,1,2000,2000
+115,Rohan Mehta,Delhi,Mobile Phone,Electronics,2024-02-25,3,20000,60000
+116,Anjali Patel,Chennai,Shoes,Fashion,2024-03-18,2,2500,5000
+117,Vikas Yadav,Delhi,T-Shirt,Fashion,2024-01-25,3,1200,3600
+118,Rohan Mehta,Delhi,T-Shirt,Fashion,2024-03-07,1,1200,1200
+119,Sanjay Das,Kolkata,Tablet,Electronics,2024-04-02,3,18000,54000
+120,Meera Joshi,Chennai,Smart Watch,Accessories,2024-02-25,2,7000,14000
+121,Priya Singh,Chennai,Shoes,Fashion,2024-02-10,3,2500,7500
+122,Arjun Nair,Kolkata,Mobile Phone,Electronics,2024-04-25,3,20000,60000
+123,Rohan Mehta,Hyderabad,Backpack,Accessories,2024-02-22,3,2000,6000
+124,Anjali Patel,Pune,Backpack,Accessories,2024-01-17,3,2000,6000
+125,Neha Gupta,Pune,T-Shirt,Fashion,2024-04-05,3,1200,3600
+126,Sanjay Das,Mumbai,Bluetooth Speaker,Electronics,2024-02-08,3,3500,10500
+127,Karan Kapoor,Hyderabad,Laptop,Electronics,2024-02-06,2,60000,120000
+128,Neha Gupta,Pune,Bluetooth Speaker,Electronics,2024-03-24,3,3500,10500
+129,Anjali Patel,Pune,Jeans,Fashion,2024-03-27,2,2200,4400
+130,Neha Gupta,Hyderabad,Jeans,Fashion,2024-01-22,3,2200,6600
+131,Arjun Nair,Delhi,Backpack,Accessories,2024-03-25,3,2000,6000
+132,Arjun Nair,Hyderabad,Shoes,Fashion,2024-04-14,1,2500,2500
+133,Aditya Singh,Mumbai,Backpack,Accessories,2024-04-13,1,2000,2000
+134,Neha Gupta,Mumbai,Laptop,Electronics,2024-02-01,1,60000,60000
+135,Sneha Iyer,Hyderabad,Mobile Phone,Electronics,2024-02-23,2,20000,40000
+136,Sanjay Das,Chennai,Bluetooth Speaker,Electronics,2024-04-01,1,3500,3500
+137,Meera Joshi,Pune,Jeans,Fashion,2024-02-01,2,2200,4400
+138,Amit Verma,Chennai,Laptop,Electronics,2024-04-09,1,60000,60000
+139,Karan Kapoor,Mumbai,Headphones,Electronics,2024-03-07,3,3000,9000
+140,Sneha Iyer,Delhi,Tablet,Electronics,2024-04-27,1,18000,18000
+141,Kavita Rao,Delhi,Jeans,Fashion,2024-04-12,1,2200,2200
+142,Sneha Iyer,Chennai,Tablet,Electronics,2024-03-17,3,18000,54000
+143,Anjali Patel,Kolkata,Jeans,Fashion,2024-04-14,3,2200,6600
+144,Meera Joshi,Hyderabad,T-Shirt,Fashion,2024-02-27,3,1200,3600
+145,Sanjay Das,Mumbai,Jeans,Fashion,2024-02-03,2,2200,4400
+146,Aditya Singh,Mumbai,Backpack,Accessories,2024-03-03,3,2000,6000
+147,Arjun Nair,Mumbai,Backpack,Accessories,2024-01-10,2,2000,4000
+148,Meera Joshi,Bangalore,Smart Watch,Accessories,2024-02-12,2,7000,14000
+149,Anjali Patel,Hyderabad,Mobile Phone,Electronics,2024-01-20,1,20000,20000
+150,Neha Gupta,Pune,Headphones,Electronics,2024-01-28,3,3000,9000
+151,Priya Singh,Pune,T-Shirt,Fashion,2024-03-10,2,1200,2400
+152,Sneha Iyer,Pune,Laptop,Electronics,2024-04-16,1,60000,60000
+153,Karan Kapoor,Pune,Bluetooth Speaker,Electronics,2024-01-03,3,3500,10500
+154,Kavita Rao,Kolkata,Bluetooth Speaker,Electronics,2024-03-02,2,3500,7000
+155,Rahul Sharma,Bangalore,Backpack,Accessories,2024-04-19,2,2000,4000
+156,Sanjay Das,Kolkata,T-Shirt,Fashion,2024-04-05,3,1200,3600
+157,Meera Joshi,Hyderabad,Bluetooth Speaker,Electronics,2024-03-03,1,3500,3500
+158,Neha Gupta,Bangalore,T-Shirt,Fashion,2024-01-04,2,1200,2400
+159,Karan Kapoor,Bangalore,T-Shirt,Fashion,2024-01-22,3,1200,3600
+160,Kavita Rao,Pune,Headphones,Electronics,2024-03-09,3,3000,9000
+161,Rahul Sharma,Pune,Bluetooth Speaker,Electronics,2024-03-25,3,3500,10500
+162,Rahul Sharma,Delhi,T-Shirt,Fashion,2024-04-20,1,1200,1200
+163,Sneha Iyer,Mumbai,Laptop,Electronics,2024-02-18,2,60000,120000
+164,Anjali Patel,Mumbai,Jeans,Fashion,2024-02-13,2,2200,4400
+165,Aditya Singh,Pune,Backpack,Accessories,2024-02-02,2,2000,4000
+166,Kavita Rao,Delhi,Jeans,Fashion,2024-04-05,1,2200,2200
+167,Vikas Yadav,Delhi,Shoes,Fashion,2024-03-24,1,2500,2500
+168,Priya Singh,Kolkata,Laptop,Electronics,2024-02-01,1,60000,60000
+169,Neha Gupta,Kolkata,Laptop,Electronics,2024-01-20,3,60000,180000
+170,Neha Gupta,Mumbai,Jeans,Fashion,2024-01-15,3,2200,6600
+171,Pooja Sharma,Mumbai,Jeans,Fashion,2024-02-02,3,2200,6600
+172,Aditya Singh,Bangalore,Headphones,Electronics,2024-03-18,3,3000,9000
+173,Meera Joshi,Chennai,Mobile Phone,Electronics,2024-02-09,1,20000,20000
+174,Priya Singh,Hyderabad,Laptop,Electronics,2024-03-14,2,60000,120000
+175,Arjun Nair,Pune,T-Shirt,Fashion,2024-01-26,3,1200,3600
+176,Priya Singh,Hyderabad,Smart Watch,Accessories,2024-03-30,1,7000,7000
+177,Aditya Singh,Bangalore,Bluetooth Speaker,Electronics,2024-04-11,1,3500,3500
+178,Pooja Sharma,Kolkata,Laptop,Electronics,2024-03-09,2,60000,120000
+179,Karan Kapoor,Chennai,Shoes,Fashion,2024-03-05,1,2500,2500
+180,Arjun Nair,Bangalore,Laptop,Electronics,2024-04-15,2,60000,120000
+181,Sneha Iyer,Delhi,T-Shirt,Fashion,2024-03-22,2,1200,2400
+182,Sanjay Das,Kolkata,Jeans,Fashion,2024-01-20,3,2200,6600
+183,Karan Kapoor,Mumbai,Tablet,Electronics,2024-02-04,3,18000,54000
+184,Pooja Sharma,Kolkata,Tablet,Electronics,2024-02-29,2,18000,36000
+185,Karan Kapoor,Kolkata,Bluetooth Speaker,Electronics,2024-02-11,2,3500,7000
+186,Kavita Rao,Mumbai,Mobile Phone,Electronics,2024-04-22,2,20000,40000
+187,Sneha Iyer,Mumbai,Jeans,Fashion,2024-03-19,3,2200,6600
+188,Arjun Nair,Pune,Shoes,Fashion,2024-03-04,1,2500,2500
+189,Kavita Rao,Bangalore,Headphones,Electronics,2024-01-28,2,3000,6000
+190,Anjali Patel,Kolkata,Backpack,Accessories,2024-02-05,2,2000,4000
+191,Sanjay Das,Hyderabad,Backpack,Accessories,2024-01-02,3,2000,6000
+192,Vikas Yadav,Mumbai,Mobile Phone,Electronics,2024-04-02,1,20000,20000
+193,Karan Kapoor,Pune,Tablet,Electronics,2024-03-29,1,18000,18000
+194,Sneha Iyer,Chennai,Jeans,Fashion,2024-04-11,2,2200,4400
+195,Rahul Sharma,Delhi,Backpack,Accessories,2024-02-21,1,2000,2000
+196,Meera Joshi,Mumbai,Backpack,Accessories,2024-03-15,3,2000,6000
+197,Anjali Patel,Pune,Tablet,Electronics,2024-02-14,3,18000,54000
+198,Karan Kapoor,Chennai,Tablet,Electronics,2024-02-15,2,18000,36000
+199,Meera Joshi,Pune,Backpack,Accessories,2024-02-02,2,2000,4000
+200,Neha Gupta,Delhi,Smart Watch,Accessories,2024-01-16,2,7000,14000
+201,Meera Joshi,Hyderabad,Headphones,Electronics,2024-01-28,1,3000,3000
+202,Meera Joshi,Pune,Backpack,Accessories,2024-03-16,3,2000,6000
+203,Aditya Singh,Hyderabad,Bluetooth Speaker,Electronics,2024-01-13,2,3500,7000
+204,Kavita Rao,Mumbai,Backpack,Accessories,2024-02-16,1,2000,2000
+205,Amit Verma,Bangalore,Laptop,Electronics,2024-03-09,3,60000,180000
+206,Amit Verma,Bangalore,Laptop,Electronics,2024-03-11,1,60000,60000
+207,Rohan Mehta,Chennai,Headphones,Electronics,2024-04-21,3,3000,9000
+208,Aditya Singh,Pune,Mobile Phone,Electronics,2024-03-14,1,20000,20000
+209,Rohan Mehta,Pune,Jeans,Fashion,2024-02-13,2,2200,4400
+210,Amit Verma,Delhi,Backpack,Accessories,2024-01-15,2,2000,4000
+211,Kavita Rao,Delhi,T-Shirt,Fashion,2024-01-10,2,1200,2400
+212,Pooja Sharma,Chennai,Laptop,Electronics,2024-01-20,1,60000,60000
+213,Aditya Singh,Hyderabad,Backpack,Accessories,2024-02-01,1,2000,2000
+214,Priya Singh,Hyderabad,T-Shirt,Fashion,2024-03-17,3,1200,3600
+215,Aditya Singh,Hyderabad,Smart Watch,Accessories,2024-02-18,3,7000,21000
+216,Sneha Iyer,Pune,Backpack,Accessories,2024-02-24,3,2000,6000
+217,Rohan Mehta,Hyderabad,Bluetooth Speaker,Electronics,2024-03-19,1,3500,3500
+218,Meera Joshi,Delhi,Smart Watch,Accessories,2024-01-28,3,7000,21000
+219,Rohan Mehta,Chennai,Mobile Phone,Electronics,2024-01-31,1,20000,20000
+220,Amit Verma,Hyderabad,Mobile Phone,Electronics,2024-01-01,1,20000,20000
+221,Karan Kapoor,Pune,Bluetooth Speaker,Electronics,2024-02-07,2,3500,7000
+222,Rahul Sharma,Mumbai,Backpack,Accessories,2024-02-06,3,2000,6000
+223,Meera Joshi,Kolkata,Jeans,Fashion,2024-03-28,1,2200,2200
+224,Neha Gupta,Bangalore,Bluetooth Speaker,Electronics,2024-04-12,3,3500,10500
+225,Sanjay Das,Mumbai,T-Shirt,Fashion,2024-03-10,1,1200,1200
+226,Neha Gupta,Chennai,Headphones,Electronics,2024-04-15,2,3000,6000
+227,Amit Verma,Delhi,Laptop,Electronics,2024-04-11,1,60000,60000
+228,Rohan Mehta,Hyderabad,Bluetooth Speaker,Electronics,2024-02-26,2,3500,7000
+229,Priya Singh,Pune,Backpack,Accessories,2024-02-21,3,2000,6000
+230,Rohan Mehta,Hyderabad,Tablet,Electronics,2024-02-26,2,18000,36000
+231,Priya Singh,Hyderabad,Laptop,Electronics,2024-04-04,2,60000,120000
+232,Anjali Patel,Hyderabad,Backpack,Accessories,2024-01-12,1,2000,2000
+233,Neha Gupta,Chennai,Bluetooth Speaker,Electronics,2024-01-03,3,3500,10500
+234,Aditya Singh,Chennai,Backpack,Accessories,2024-01-06,3,2000,6000
+235,Aditya Singh,Kolkata,Headphones,Electronics,2024-03-07,2,3000,6000
+236,Arjun Nair,Pune,Backpack,Accessories,2024-03-15,1,2000,2000
+237,Karan Kapoor,Chennai,Jeans,Fashion,2024-03-01,1,2200,2200
+238,Anjali Patel,Pune,Shoes,Fashion,2024-03-26,2,2500,5000
+239,Priya Singh,Kolkata,Headphones,Electronics,2024-02-22,2,3000,6000
+240,Meera Joshi,Pune,Backpack,Accessories,2024-04-30,3,2000,6000
+241,Karan Kapoor,Kolkata,Tablet,Electronics,2024-02-28,1,18000,18000
+242,Priya Singh,Bangalore,Backpack,Accessories,2024-01-15,2,2000,4000
+243,Aditya Singh,Pune,Tablet,Electronics,2024-03-25,1,18000,18000
+244,Kavita Rao,Hyderabad,Jeans,Fashion,2024-01-07,2,2200,4400
+245,Neha Gupta,Hyderabad,Shoes,Fashion,2024-04-06,3,2500,7500
+246,Sneha Iyer,Chennai,Jeans,Fashion,2024-01-27,1,2200,2200
+247,Rohan Mehta,Hyderabad,Headphones,Electronics,2024-02-26,2,3000,6000
+248,Sanjay Das,Chennai,Jeans,Fashion,2024-01-04,1,2200,2200
+249,Arjun Nair,Hyderabad,Smart Watch,Accessories,2024-01-21,3,7000,21000
+250,Rohan Mehta,Hyderabad,Laptop,Electronics,2024-02-22,3,60000,180000
+251,Priya Singh,Mumbai,Mobile Phone,Electronics,2024-01-16,2,20000,40000
+252,Arjun Nair,Kolkata,Headphones,Electronics,2024-04-29,2,3000,6000
+253,Meera Joshi,Bangalore,Tablet,Electronics,2024-02-04,3,18000,54000
+254,Karan Kapoor,Kolkata,Jeans,Fashion,2024-02-01,2,2200,4400
+255,Sneha Iyer,Hyderabad,Headphones,Electronics,2024-01-25,2,3000,6000
+256,Sanjay Das,Hyderabad,Tablet,Electronics,2024-04-22,3,18000,54000
+257,Amit Verma,Kolkata,Mobile Phone,Electronics,2024-04-08,2,20000,40000
+258,Aditya Singh,Kolkata,T-Shirt,Fashion,2024-04-29,2,1200,2400
+259,Aditya Singh,Hyderabad,Backpack,Accessories,2024-02-06,1,2000,2000
+260,Meera Joshi,Bangalore,Bluetooth Speaker,Electronics,2024-03-25,3,3500,10500
+261,Sneha Iyer,Kolkata,Headphones,Electronics,2024-03-09,2,3000,6000
+262,Sneha Iyer,Bangalore,Shoes,Fashion,2024-04-07,3,2500,7500
+263,Vikas Yadav,Pune,Jeans,Fashion,2024-04-21,2,2200,4400
+264,Neha Gupta,Chennai,Smart Watch,Accessories,2024-02-19,3,7000,21000
+265,Neha Gupta,Kolkata,T-Shirt,Fashion,2024-02-10,1,1200,1200
+266,Meera Joshi,Pune,T-Shirt,Fashion,2024-03-25,2,1200,2400
+267,Aditya Singh,Kolkata,Headphones,Electronics,2024-01-05,2,3000,6000
+268,Amit Verma,Hyderabad,Bluetooth Speaker,Electronics,2024-04-21,2,3500,7000
+269,Priya Singh,Kolkata,Jeans,Fashion,2024-03-08,1,2200,2200
+270,Sanjay Das,Pune,Laptop,Electronics,2024-01-19,3,60000,180000
+271,Karan Kapoor,Kolkata,Headphones,Electronics,2024-03-01,1,3000,3000
+272,Aditya Singh,Bangalore,Shoes,Fashion,2024-03-29,3,2500,7500
+273,Karan Kapoor,Chennai,Mobile Phone,Electronics,2024-04-19,2,20000,40000
+274,Arjun Nair,Kolkata,Tablet,Electronics,2024-02-10,2,18000,36000
+275,Arjun Nair,Chennai,Jeans,Fashion,2024-01-05,3,2200,6600
+276,Pooja Sharma,Delhi,Smart Watch,Accessories,2024-03-28,3,7000,21000
+277,Sanjay Das,Bangalore,Smart Watch,Accessories,2024-01-12,3,7000,21000
+278,Karan Kapoor,Delhi,Mobile Phone,Electronics,2024-01-22,2,20000,40000
+279,Meera Joshi,Bangalore,Laptop,Electronics,2024-02-11,1,60000,60000
+280,Aditya Singh,Delhi,Backpack,Accessories,2024-02-17,2,2000,4000
+281,Karan Kapoor,Mumbai,Smart Watch,Accessories,2024-02-22,3,7000,21000
+282,Pooja Sharma,Chennai,Headphones,Electronics,2024-01-23,1,3000,3000
+283,Priya Singh,Hyderabad,T-Shirt,Fashion,2024-03-28,3,1200,3600
+284,Neha Gupta,Pune,Bluetooth Speaker,Electronics,2024-01-30,1,3500,3500
+285,Sneha Iyer,Chennai,Backpack,Accessories,2024-02-02,2,2000,4000
+286,Arjun Nair,Delhi,Jeans,Fashion,2024-03-27,2,2200,4400
+287,Vikas Yadav,Mumbai,Mobile Phone,Electronics,2024-04-30,2,20000,40000
+288,Anjali Patel,Hyderabad,Backpack,Accessories,2024-02-24,3,2000,6000
+289,Meera Joshi,Bangalore,Jeans,Fashion,2024-01-26,2,2200,4400
+290,Karan Kapoor,Kolkata,Jeans,Fashion,2024-01-31,1,2200,2200
+291,Karan Kapoor,Hyderabad,Shoes,Fashion,2024-02-07,3,2500,7500
+292,Meera Joshi,Bangalore,Laptop,Electronics,2024-02-20,3,60000,180000
+293,Rohan Mehta,Delhi,Bluetooth Speaker,Electronics,2024-04-09,3,3500,10500
+294,Meera Joshi,Delhi,Bluetooth Speaker,Electronics,2024-03-04,3,3500,10500
+295,Kavita Rao,Bangalore,Smart Watch,Accessories,2024-04-12,3,7000,21000
+296,Anjali Patel,Mumbai,Smart Watch,Accessories,2024-02-02,3,7000,21000
+297,Arjun Nair,Kolkata,Headphones,Electronics,2024-01-13,3,3000,9000
+298,Sanjay Das,Chennai,Laptop,Electronics,2024-04-10,2,60000,120000
+299,Sneha Iyer,Delhi,Bluetooth Speaker,Electronics,2024-04-03,2,3500,7000
+300,Amit Verma,Delhi,Backpack,Accessories,2024-04-05,2,2000,4000
+301,Karan Kapoor,Mumbai,Smart Watch,Accessories,2024-04-10,1,7000,7000
+302,Vikas Yadav,Bangalore,Tablet,Electronics,2024-04-26,3,18000,54000
+303,Rohan Mehta,Kolkata,Headphones,Electronics,2024-04-26,2,3000,6000
+304,Kavita Rao,Pune,Backpack,Accessories,2024-04-21,3,2000,6000
+305,Anjali Patel,Kolkata,Mobile Phone,Electronics,2024-01-10,2,20000,40000
+306,Amit Verma,Kolkata,Smart Watch,Accessories,2024-04-02,3,7000,21000
+307,Arjun Nair,Pune,Tablet,Electronics,2024-01-12,2,18000,36000
+308,Aditya Singh,Pune,Laptop,Electronics,2024-03-09,2,60000,120000
+309,Priya Singh,Pune,Shoes,Fashion,2024-04-05,3,2500,7500
+310,Arjun Nair,Bangalore,Bluetooth Speaker,Electronics,2024-04-15,2,3500,7000
+311,Arjun Nair,Bangalore,Mobile Phone,Electronics,2024-01-30,3,20000,60000
+312,Sneha Iyer,Delhi,Bluetooth Speaker,Electronics,2024-02-11,3,3500,10500
+313,Sanjay Das,Hyderabad,Smart Watch,Accessories,2024-01-09,3,7000,21000
+314,Arjun Nair,Kolkata,Jeans,Fashion,2024-02-08,3,2200,6600
+315,Arjun Nair,Pune,Mobile Phone,Electronics,2024-01-06,1,20000,20000
+316,Rahul Sharma,Bangalore,Jeans,Fashion,2024-01-13,1,2200,2200
+317,Neha Gupta,Hyderabad,Headphones,Electronics,2024-02-28,2,3000,6000
+318,Anjali Patel,Chennai,Tablet,Electronics,2024-03-16,2,18000,36000
+319,Meera Joshi,Chennai,Headphones,Electronics,2024-03-24,2,3000,6000
+320,Priya Singh,Kolkata,Jeans,Fashion,2024-02-22,3,2200,6600
+321,Rohan Mehta,Delhi,Shoes,Fashion,2024-02-26,1,2500,2500
+322,Sneha Iyer,Mumbai,Shoes,Fashion,2024-03-28,1,2500,2500
+323,Anjali Patel,Hyderabad,Shoes,Fashion,2024-02-20,1,2500,2500
+324,Rohan Mehta,Mumbai,Mobile Phone,Electronics,2024-01-12,2,20000,40000
+325,Arjun Nair,Mumbai,Bluetooth Speaker,Electronics,2024-01-07,1,3500,3500
+326,Aditya Singh,Bangalore,Smart Watch,Accessories,2024-04-10,1,7000,7000
+327,Pooja Sharma,Mumbai,Mobile Phone,Electronics,2024-01-27,3,20000,60000
+328,Pooja Sharma,Mumbai,Smart Watch,Accessories,2024-04-09,2,7000,14000
+329,Amit Verma,Kolkata,Bluetooth Speaker,Electronics,2024-02-05,1,3500,3500
+330,Kavita Rao,Mumbai,Headphones,Electronics,2024-02-02,3,3000,9000
+331,Aditya Singh,Mumbai,Mobile Phone,Electronics,2024-04-20,3,20000,60000
+332,Rahul Sharma,Mumbai,Laptop,Electronics,2024-04-11,2,60000,120000
+333,Aditya Singh,Mumbai,Bluetooth Speaker,Electronics,2024-01-03,2,3500,7000
+334,Amit Verma,Bangalore,Laptop,Electronics,2024-04-04,1,60000,60000
+335,Karan Kapoor,Hyderabad,Mobile Phone,Electronics,2024-01-09,3,20000,60000
+336,Sneha Iyer,Pune,Shoes,Fashion,2024-03-16,3,2500,7500
+337,Priya Singh,Pune,Tablet,Electronics,2024-03-19,1,18000,18000
+338,Rahul Sharma,Chennai,Tablet,Electronics,2024-02-28,2,18000,36000
+339,Arjun Nair,Delhi,Laptop,Electronics,2024-04-18,2,60000,120000
+340,Karan Kapoor,Pune,Mobile Phone,Electronics,2024-04-01,2,20000,40000
+341,Sanjay Das,Pune,Mobile Phone,Electronics,2024-02-11,1,20000,20000
+342,Pooja Sharma,Mumbai,Mobile Phone,Electronics,2024-02-05,1,20000,20000
+343,Pooja Sharma,Chennai,Bluetooth Speaker,Electronics,2024-04-01,3,3500,10500
+344,Anjali Patel,Pune,Bluetooth Speaker,Electronics,2024-02-07,3,3500,10500
+345,Sneha Iyer,Hyderabad,Bluetooth Speaker,Electronics,2024-01-13,2,3500,7000
+346,Aditya Singh,Chennai,Mobile Phone,Electronics,2024-03-24,3,20000,60000
+347,Sanjay Das,Kolkata,Tablet,Electronics,2024-04-20,3,18000,54000
+348,Neha Gupta,Pune,Jeans,Fashion,2024-02-22,1,2200,2200
+349,Anjali Patel,Kolkata,Jeans,Fashion,2024-02-23,2,2200,4400
+350,Meera Joshi,Delhi,Shoes,Fashion,2024-02-10,2,2500,5000
+351,Arjun Nair,Bangalore,Shoes,Fashion,2024-03-28,1,2500,2500
+352,Sanjay Das,Pune,Mobile Phone,Electronics,2024-04-16,1,20000,20000
+353,Priya Singh,Delhi,T-Shirt,Fashion,2024-04-05,1,1200,1200
+354,Meera Joshi,Bangalore,Headphones,Electronics,2024-01-08,3,3000,9000
+355,Pooja Sharma,Hyderabad,Tablet,Electronics,2024-03-26,2,18000,36000
+356,Priya Singh,Pune,Shoes,Fashion,2024-04-30,3,2500,7500
+357,Aditya Singh,Pune,Laptop,Electronics,2024-03-17,2,60000,120000
+358,Rohan Mehta,Bangalore,Mobile Phone,Electronics,2024-03-05,3,20000,60000
+359,Neha Gupta,Mumbai,Jeans,Fashion,2024-04-18,1,2200,2200
+360,Priya Singh,Bangalore,Tablet,Electronics,2024-01-15,2,18000,36000
+361,Aditya Singh,Bangalore,Bluetooth Speaker,Electronics,2024-04-13,1,3500,3500
+362,Karan Kapoor,Kolkata,Tablet,Electronics,2024-03-19,3,18000,54000
+363,Arjun Nair,Chennai,Tablet,Electronics,2024-03-18,1,18000,18000
+364,Sanjay Das,Chennai,Backpack,Accessories,2024-01-24,1,2000,2000
+365,Rohan Mehta,Chennai,Backpack,Accessories,2024-02-14,2,2000,4000
+366,Rahul Sharma,Mumbai,Headphones,Electronics,2024-03-25,3,3000,9000
+367,Karan Kapoor,Delhi,Headphones,Electronics,2024-03-22,3,3000,9000
+368,Rahul Sharma,Delhi,Tablet,Electronics,2024-02-18,1,18000,18000
+369,Karan Kapoor,Pune,Shoes,Fashion,2024-02-17,1,2500,2500
+370,Rohan Mehta,Chennai,Shoes,Fashion,2024-03-17,3,2500,7500
+371,Priya Singh,Delhi,Headphones,Electronics,2024-04-06,1,3000,3000
+372,Pooja Sharma,Delhi,Mobile Phone,Electronics,2024-02-26,2,20000,40000
+373,Arjun Nair,Pune,Jeans,Fashion,2024-02-26,3,2200,6600
+374,Karan Kapoor,Bangalore,Smart Watch,Accessories,2024-01-15,3,7000,21000
+375,Anjali Patel,Pune,Mobile Phone,Electronics,2024-03-27,2,20000,40000
+376,Arjun Nair,Hyderabad,Jeans,Fashion,2024-03-26,3,2200,6600
+377,Rohan Mehta,Delhi,Smart Watch,Accessories,2024-03-17,2,7000,14000
+378,Rahul Sharma,Delhi,Smart Watch,Accessories,2024-01-28,2,7000,14000
+379,Aditya Singh,Mumbai,Backpack,Accessories,2024-02-11,2,2000,4000
+380,Priya Singh,Delhi,Jeans,Fashion,2024-02-25,3,2200,6600
+381,Amit Verma,Mumbai,T-Shirt,Fashion,2024-03-31,3,1200,3600
+382,Neha Gupta,Hyderabad,Tablet,Electronics,2024-04-13,3,18000,54000
+383,Anjali Patel,Delhi,T-Shirt,Fashion,2024-01-06,3,1200,3600
+384,Karan Kapoor,Delhi,Jeans,Fashion,2024-04-20,1,2200,2200
+385,Anjali Patel,Hyderabad,T-Shirt,Fashion,2024-02-21,3,1200,3600
+386,Meera Joshi,Chennai,T-Shirt,Fashion,2024-01-15,2,1200,2400
+387,Karan Kapoor,Delhi,Shoes,Fashion,2024-04-12,1,2500,2500
+388,Pooja Sharma,Pune,Shoes,Fashion,2024-02-25,1,2500,2500
+389,Kavita Rao,Delhi,Smart Watch,Accessories,2024-03-16,2,7000,14000
+390,Karan Kapoor,Hyderabad,Mobile Phone,Electronics,2024-04-21,2,20000,40000
+391,Rohan Mehta,Chennai,Shoes,Fashion,2024-02-12,1,2500,2500
+392,Aditya Singh,Mumbai,Mobile Phone,Electronics,2024-03-22,3,20000,60000
+393,Priya Singh,Hyderabad,Tablet,Electronics,2024-04-25,1,18000,18000
+394,Aditya Singh,Bangalore,Shoes,Fashion,2024-04-14,3,2500,7500
+395,Arjun Nair,Kolkata,Headphones,Electronics,2024-01-14,1,3000,3000
+396,Amit Verma,Bangalore,Smart Watch,Accessories,2024-03-18,1,7000,7000
+397,Amit Verma,Kolkata,Mobile Phone,Electronics,2024-04-08,1,20000,20000
+398,Arjun Nair,Pune,Jeans,Fashion,2024-04-07,3,2200,6600
+399,Pooja Sharma,Pune,Bluetooth Speaker,Electronics,2024-03-22,3,3500,10500
+400,Pooja Sharma,Bangalore,Shoes,Fashion,2024-02-26,1,2500,2500
+401,Priya Singh,Pune,Jeans,Fashion,2024-02-08,3,2200,6600
+402,Aditya Singh,Bangalore,Bluetooth Speaker,Electronics,2024-02-15,1,3500,3500
+403,Vikas Yadav,Delhi,Backpack,Accessories,2024-02-27,2,2000,4000
+404,Rahul Sharma,Delhi,Shoes,Fashion,2024-01-10,2,2500,5000
+405,Arjun Nair,Kolkata,Mobile Phone,Electronics,2024-03-17,3,20000,60000
+406,Vikas Yadav,Pune,Jeans,Fashion,2024-03-11,3,2200,6600
+407,Aditya Singh,Chennai,Laptop,Electronics,2024-04-26,2,60000,120000
+408,Aditya Singh,Hyderabad,Smart Watch,Accessories,2024-03-18,2,7000,14000
+409,Sneha Iyer,Hyderabad,Headphones,Electronics,2024-02-27,1,3000,3000
+410,Priya Singh,Kolkata,Shoes,Fashion,2024-01-11,3,2500,7500
+411,Vikas Yadav,Chennai,Headphones,Electronics,2024-02-01,1,3000,3000
+412,Meera Joshi,Pune,Jeans,Fashion,2024-03-07,3,2200,6600
+413,Pooja Sharma,Mumbai,Shoes,Fashion,2024-04-27,2,2500,5000
+414,Rohan Mehta,Pune,T-Shirt,Fashion,2024-03-27,2,1200,2400
+415,Pooja Sharma,Delhi,Shoes,Fashion,2024-02-12,1,2500,2500
+416,Priya Singh,Hyderabad,T-Shirt,Fashion,2024-02-02,2,1200,2400
+417,Meera Joshi,Kolkata,Bluetooth Speaker,Electronics,2024-02-12,1,3500,3500
+418,Priya Singh,Hyderabad,Headphones,Electronics,2024-02-09,2,3000,6000
+419,Arjun Nair,Chennai,T-Shirt,Fashion,2024-03-17,1,1200,1200
+420,Meera Joshi,Delhi,Backpack,Accessories,2024-02-18,3,2000,6000
+421,Arjun Nair,Kolkata,Shoes,Fashion,2024-03-26,1,2500,2500
+422,Meera Joshi,Kolkata,Tablet,Electronics,2024-03-23,1,18000,18000
+423,Arjun Nair,Pune,Tablet,Electronics,2024-01-03,2,18000,36000
+424,Anjali Patel,Bangalore,Headphones,Electronics,2024-02-13,1,3000,3000
+425,Aditya Singh,Pune,Smart Watch,Accessories,2024-01-18,1,7000,7000
+426,Amit Verma,Delhi,Backpack,Accessories,2024-03-05,1,2000,2000
+427,Aditya Singh,Hyderabad,Tablet,Electronics,2024-03-25,1,18000,18000
+428,Anjali Patel,Kolkata,Bluetooth Speaker,Electronics,2024-03-17,1,3500,3500
+429,Karan Kapoor,Mumbai,Headphones,Electronics,2024-04-16,1,3000,3000
+430,Meera Joshi,Kolkata,Bluetooth Speaker,Electronics,2024-04-02,1,3500,3500
+431,Sneha Iyer,Delhi,T-Shirt,Fashion,2024-03-27,2,1200,2400
+432,Meera Joshi,Mumbai,Jeans,Fashion,2024-02-06,3,2200,6600
+433,Aditya Singh,Chennai,Jeans,Fashion,2024-03-09,1,2200,2200
+434,Neha Gupta,Bangalore,Jeans,Fashion,2024-02-17,1,2200,2200
+435,Arjun Nair,Hyderabad,Jeans,Fashion,2024-04-08,2,2200,4400
+436,Rohan Mehta,Kolkata,T-Shirt,Fashion,2024-03-08,3,1200,3600
+437,Karan Kapoor,Mumbai,Smart Watch,Accessories,2024-01-18,3,7000,21000
+438,Kavita Rao,Bangalore,Laptop,Electronics,2024-03-02,3,60000,180000
+439,Kavita Rao,Bangalore,Tablet,Electronics,2024-04-01,1,18000,18000
+440,Kavita Rao,Hyderabad,Mobile Phone,Electronics,2024-01-11,2,20000,40000
+441,Aditya Singh,Mumbai,Backpack,Accessories,2024-04-25,2,2000,4000
+442,Vikas Yadav,Mumbai,T-Shirt,Fashion,2024-04-26,1,1200,1200
+443,Neha Gupta,Kolkata,Jeans,Fashion,2024-04-29,2,2200,4400
+444,Rahul Sharma,Pune,Laptop,Electronics,2024-03-05,2,60000,120000
+445,Anjali Patel,Mumbai,T-Shirt,Fashion,2024-02-17,1,1200,1200
+446,Neha Gupta,Delhi,Shoes,Fashion,2024-04-17,1,2500,2500
+447,Meera Joshi,Chennai,Shoes,Fashion,2024-01-18,1,2500,2500
+448,Rahul Sharma,Bangalore,Jeans,Fashion,2024-04-16,3,2200,6600
+449,Amit Verma,Kolkata,Jeans,Fashion,2024-03-19,2,2200,4400
+450,Rahul Sharma,Delhi,Laptop,Electronics,2024-01-28,2,60000,120000
+451,Kavita Rao,Mumbai,Tablet,Electronics,2024-03-18,3,18000,54000
+452,Vikas Yadav,Pune,Mobile Phone,Electronics,2024-01-31,2,20000,40000
+453,Rohan Mehta,Delhi,Laptop,Electronics,2024-02-23,1,60000,60000
+454,Arjun Nair,Kolkata,Bluetooth Speaker,Electronics,2024-01-09,2,3500,7000
+455,Priya Singh,Kolkata,Jeans,Fashion,2024-03-09,3,2200,6600
+456,Rahul Sharma,Chennai,Tablet,Electronics,2024-01-31,3,18000,54000
+457,Meera Joshi,Mumbai,Backpack,Accessories,2024-01-01,2,2000,4000
+458,Pooja Sharma,Bangalore,Smart Watch,Accessories,2024-02-23,3,7000,21000
+459,Amit Verma,Chennai,Mobile Phone,Electronics,2024-02-16,3,20000,60000
+460,Priya Singh,Hyderabad,Tablet,Electronics,2024-04-10,3,18000,54000
+461,Vikas Yadav,Hyderabad,Laptop,Electronics,2024-04-21,2,60000,120000
+462,Sneha Iyer,Delhi,T-Shirt,Fashion,2024-02-02,2,1200,2400
+463,Meera Joshi,Delhi,Shoes,Fashion,2024-02-14,1,2500,2500
+464,Neha Gupta,Chennai,Mobile Phone,Electronics,2024-04-04,3,20000,60000
+465,Aditya Singh,Bangalore,Headphones,Electronics,2024-02-15,1,3000,3000
+466,Vikas Yadav,Bangalore,Headphones,Electronics,2024-02-29,3,3000,9000
+467,Meera Joshi,Pune,Headphones,Electronics,2024-01-09,1,3000,3000
+468,Meera Joshi,Kolkata,Jeans,Fashion,2024-02-07,1,2200,2200
+469,Neha Gupta,Delhi,Smart Watch,Accessories,2024-02-10,1,7000,7000
+470,Sanjay Das,Bangalore,Tablet,Electronics,2024-04-14,2,18000,36000
+471,Vikas Yadav,Pune,Backpack,Accessories,2024-04-06,1,2000,2000
+472,Arjun Nair,Mumbai,Backpack,Accessories,2024-04-20,2,2000,4000
+473,Aditya Singh,Delhi,Shoes,Fashion,2024-01-16,2,2500,5000
+474,Aditya Singh,Bangalore,T-Shirt,Fashion,2024-04-05,2,1200,2400
+475,Sneha Iyer,Pune,Shoes,Fashion,2024-03-04,1,2500,2500
+476,Meera Joshi,Pune,Shoes,Fashion,2024-02-04,3,2500,7500
+477,Aditya Singh,Delhi,T-Shirt,Fashion,2024-02-25,1,1200,1200
+478,Pooja Sharma,Kolkata,Headphones,Electronics,2024-02-07,3,3000,9000
+479,Anjali Patel,Delhi,Mobile Phone,Electronics,2024-03-25,2,20000,40000
+480,Rohan Mehta,Bangalore,Jeans,Fashion,2024-04-01,3,2200,6600
+481,Karan Kapoor,Mumbai,Jeans,Fashion,2024-02-27,2,2200,4400
+482,Rahul Sharma,Chennai,Shoes,Fashion,2024-02-25,3,2500,7500
+483,Rohan Mehta,Chennai,Laptop,Electronics,2024-03-26,1,60000,60000
+484,Arjun Nair,Pune,Shoes,Fashion,2024-04-12,3,2500,7500
+485,Meera Joshi,Chennai,Headphones,Electronics,2024-01-19,1,3000,3000
+486,Kavita Rao,Hyderabad,Jeans,Fashion,2024-01-17,1,2200,2200
+487,Priya Singh,Mumbai,Shoes,Fashion,2024-02-19,2,2500,5000
+488,Pooja Sharma,Delhi,Bluetooth Speaker,Electronics,2024-03-27,1,3500,3500
+489,Sneha Iyer,Bangalore,Shoes,Fashion,2024-04-07,2,2500,5000
+490,Priya Singh,Hyderabad,Headphones,Electronics,2024-02-16,3,3000,9000
+491,Karan Kapoor,Bangalore,Backpack,Accessories,2024-01-15,1,2000,2000
+492,Rahul Sharma,Chennai,Headphones,Electronics,2024-03-07,2,3000,6000
+493,Karan Kapoor,Hyderabad,Mobile Phone,Electronics,2024-04-09,2,20000,40000
+494,Rohan Mehta,Chennai,Jeans,Fashion,2024-03-19,1,2200,2200
+495,Rohan Mehta,Chennai,Jeans,Fashion,2024-01-16,1,2200,2200
+496,Amit Verma,Kolkata,Mobile Phone,Electronics,2024-01-23,2,20000,40000
+497,Sanjay Das,Chennai,Jeans,Fashion,2024-04-13,1,2200,2200
+498,Arjun Nair,Kolkata,Shoes,Fashion,2024-02-14,3,2500,7500
+499,Meera Joshi,Delhi,Tablet,Electronics,2024-02-07,3,18000,54000
+500,Sanjay Das,Bangalore,Headphones,Electronics,2024-03-31,3,3000,9000
